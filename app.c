@@ -3,22 +3,8 @@
 #include <unistd.h>
 #include <sys/shm.h>
 #include <sys/ipc.h>
+#include "common.h"
 
-#define MAX 5000
-
-typedef enum {PRONTO, BLOQUEADO, EXECUTANDO, TERMINADO} Estado;
-typedef enum {NENHUM, LEITURA, ESCRITA} OpPendente;
-
-typedef struct Processo 
-{
-    int pid;
-    int pc; // Contador de processo 
-    int n;
-    Estado estado;
-    OpPendente opPendente;
-    int acessosLeitura;
-    int acessosEscrita;
-} Processo;
 
 Processo *processos = NULL;
 int indice = 0;

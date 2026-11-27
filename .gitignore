@@ -4,3 +4,5 @@
 !*.*
 # exceto diretórios (senão o git não entra neles)
 !*/
+
+!Makefile
