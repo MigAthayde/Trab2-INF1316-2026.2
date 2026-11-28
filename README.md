@@ -69,7 +69,6 @@ A cada 500 ms o `InterControllerSim` gera:
 | IRQ2 | Fim de operação em D2 | 0.05 |
 | IRQ3 | Fim de operação na partição de swap | 0.5 |
 
-<!-- TODO: ajustar se vocês mudaram as probabilidades -->
 
 ### Comunicação (IPC)
 

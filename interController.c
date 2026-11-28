@@ -1,8 +1,10 @@
 #include <stdlib.h>
 #include <unistd.h>
 
-#define P1 30
-#define P2 20
+#define P1 10
+#define P2 5
+#define P3 50
+
 
 int main(void)
 {
@@ -28,6 +30,13 @@ int main(void)
         if (rand() % 100 < P2)
         {
             irq = 2;
+            write(1, &irq, sizeof(int));
+        }
+
+        // IRQ3: Fim de operacao de escrita em pipe (probabilidade P3)
+        if (rand() % 100 < P3)
+        {
+            irq = 3;
             write(1, &irq, sizeof(int));
         }
     }

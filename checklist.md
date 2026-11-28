@@ -20,8 +20,8 @@
 - [x] Garantir que nenhum `printf` vá para o stdout do app (o stdout é o pipe)
 
 ## 3. `interController.c`
-- [ ] `P1 10`, `P2 5`, `P3 50`
-- [ ] Gerar a IRQ3 (`irq = 3`)
+- [x] `P1 10`, `P2 5`, `P3 50`
+- [x] Gerar a IRQ3 (`irq = 3`)
 
 ## 4. `memory_manager.h` / `.c` (novo)
 - [ ] Structs `PageTableEntry`, `Frame` e `SwapRequest` (com `op` e `pc`)
