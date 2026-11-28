@@ -1,36 +1,31 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 #include <unistd.h>
 #include <sys/wait.h>
 #include <sys/shm.h>
 #include <sys/ipc.h>
+#include "common.h"
+#include "memory_manager.h"
 #include <signal.h>
 
-typedef enum {PRONTO, BLOQUEADO, EXECUTANDO, TERMINADO} Estado;
-typedef enum {NENHUM, LEITURA, ESCRITA} OpPendente;
-
-typedef struct Processo 
-{
-    int pid;
-    int pc; // Contador de processo 
-    int n;
-    Estado estado;
-    OpPendente opPendente;
-    int acessosLeitura;
-    int acessosEscrita;
-} Processo;
 
 // VARIÁVEIS GLOBAIS!!!!!
 Processo *processos;
 int atual = -1;
+int filaD1[NUM_APPS];
+int tamD1 = 0;
+
+int filaD2[NUM_APPS];
+int tamD2 = 0;
 //////////////////////////
 
 int escolherProximoPronto(Processo *processos, int atual)
 {
-    int inicio = (atual == -1) ? 0 : (atual + 1) % 6;
-    for (int i = 0; i < 6; i++)
+    int inicio = (atual == -1) ? 0 : (atual + 1) % NUM_APPS;
+    for (int i = 0; i < NUM_APPS; i++)
     {
-        int idx = (inicio + i) % 6;
+        int idx = (inicio + i) % NUM_APPS;
         if (processos[idx].estado == PRONTO)
         {
             return idx;
@@ -44,11 +39,12 @@ void verificarTerminados(Processo *processos, int *atual)
     int p;
     while ((p = waitpid(-1, NULL, WNOHANG)) > 0)
     {
-        for (int i = 0; i < 6; i++)
+        for (int i = 0; i < NUM_APPS; i++)
         {
             if (processos[i].pid == p)
             {
                 processos[i].estado = TERMINADO;
+                mm_release_process(i);
                 printf("[Kernel] A%d terminou (pc=%d)\n", i + 1, processos[i].pc);
                 if (*atual == i)
                 {
@@ -62,7 +58,7 @@ void verificarTerminados(Processo *processos, int *atual)
 
 int verificarTodosTerminaram(Processo *processos)
 {
-    for (int i = 0; i < 6; i++)
+    for (int i = 0; i < NUM_APPS; i++)
     {
         if (processos[i].estado != TERMINADO)
         {
@@ -70,6 +66,21 @@ int verificarTodosTerminaram(Processo *processos)
         }
     }
     return 1;
+}
+
+void escalonarProximo(void){
+    int proximo = escolherProximoPronto(processos, atual);
+    if (proximo != -1)
+    {
+        atual = proximo;
+        processos[atual].estado = EXECUTANDO;
+        printf("[Kernel] A%d executando (pc=%d)\n", atual + 1, processos[atual].pc);
+        kill(processos[atual].pid, SIGCONT);
+    }
+    else
+    {
+        atual = -1;
+    }
 }
 
 // Essa função aqui vai ser usada como sigtstp handler
@@ -112,11 +123,17 @@ void tabelaProcessos(int sig)
     }
 }
 
-int main(void)
+int main(int argc, char *argv[])
 {
-    int pid1, pid2, pid3, pid4, pid5, pid6, pid7;
+    int usarGlobal = 0;
+    
+    if (argc >= 2 && strcmp(argv[1], "global") == 0)
+    {
+        usarGlobal = 1;
+    }
+    mm_init(usarGlobal);
+    printf("Inicializando kernelSim (politica: %s)...\n", usarGlobal ? "global" : "local");
 
-    printf("Inicializando kernelSim...\n");
     int fd[2];
     if(pipe(fd) == -1)
     {
@@ -124,7 +141,7 @@ int main(void)
         exit(1);
     }
 
-    int shmid = shmget(IPC_PRIVATE, sizeof(Processo) * 6, IPC_CREAT | 0666);
+    int shmid = shmget(IPC_PRIVATE, sizeof(Processo) * NUM_APPS, IPC_CREAT | 0666);
     if(shmid < 0)
     {
         perror("Erro ao criar memoria compartilhada com shmget");
@@ -141,159 +158,55 @@ int main(void)
     char shmid_str[20];
     sprintf(shmid_str, "%d", shmid);
     // 3. Inicializar cada posicao da tabela de processos (PCB)
-    for (int i = 0; i < 6; i++)
+    for (int i = 0; i < NUM_APPS; i++)
     {
         processos[i].pid = 0;
         processos[i].pc = 0;
-        processos[i].n = 0;
+        processos[i].mem = -1;
         processos[i].estado = PRONTO;
         processos[i].opPendente = NENHUM;
+        processos[i].dispositivo = SEM_DISPOSITIVO;
         processos[i].acessosLeitura = 0;
         processos[i].acessosEscrita = 0;
+        processos[i].acessosD1 = 0;
+        processos[i].acessosD2 = 0;
     }
 
     // 4. Preencher o PID de cada processo logo apos o fork correspondente
-    pid1 = fork();
-    if (pid1 < 0)
+        for (int i = 0; i < NUM_APPS; i++)
     {
-        perror("Erro ao criar a aplicacao A1");
-        exit(1);
+        int pid = fork();
+        if (pid < 0)
+        {
+            perror("Erro ao criar aplicacao");
+            exit(1);
+        }
+        else if (pid == 0)
+        {
+            char idx_str[10];
+            sprintf(idx_str, "%d", i);
+            close(fd[0]);
+            dup2(fd[1], 1);
+            close(fd[1]);
+            execl("./app", "app", idx_str, shmid_str, NULL);
+            perror("Erro ao executar aplicacao");
+            exit(1);
+        }
+        else
+        {
+            processos[i].pid = pid;
+            kill(pid, SIGSTOP);
+        }
     }
-    else if (pid1 == 0) // Entrando no processo filho A1
-    {
-        // 5. Teste para verificar se a memoria compartilhada funciona (Passo 5)
-        close(fd[0]);
-        dup2(fd[1], 1);
-        close(fd[1]);
-        execl("./app", "app", "0", shmid_str, NULL);
-        perror("Erro ao executar a aplicacao A1");
-        exit(1);
-    }
-    else
-    {
-        processos[0].pid = pid1;
-        kill(pid1, SIGSTOP);
-    }
-
-    pid2 = fork();
-    if (pid2 < 0)
-    {
-        perror("Erro ao criar aplicacao A2");
-        exit(1);
-    }
-    else if (pid2 == 0)
-    {
-        // Processo filho para A2
-        close(fd[0]);
-        dup2(fd[1], 1);
-        close(fd[1]);
-        execl("./app", "app", "1", shmid_str, NULL);
-        perror("Erro ao executar a aplicacao A2");
-        exit(1);
-    }
-    else
-    {
-        processos[1].pid = pid2;
-        kill(pid2, SIGSTOP);
-    }
-
-    pid3 = fork();
-    if (pid3 < 0)
-    {
-        perror("Erro ao criar aplicacao A3");
-        exit(1);
-    }
-    else if (pid3 == 0)
-    {
-        // Processo filho para A3
-        close(fd[0]);
-        dup2(fd[1], 1);
-        close(fd[1]);
-        execl("./app", "app", "2", shmid_str, NULL);
-        perror("Erro ao executar a aplicacao A3");
-        exit(1);
-    }
-    else
-    {
-        processos[2].pid = pid3;
-        kill(pid3, SIGSTOP);
-    }
-
-    pid4 = fork();
-    if (pid4 < 0)
-    {
-        perror("Erro ao criar aplicacao A4");
-        exit(1);
-    }
-    else if (pid4 == 0)
-    {
-        // Processo filho para A4
-        close(fd[0]);
-        dup2(fd[1], 1);
-        close(fd[1]);
-        execl("./app", "app", "3", shmid_str, NULL);
-        perror("Erro ao executar a aplicacao A4");
-        exit(1);
-    }
-    else
-    {
-        processos[3].pid = pid4;
-        kill(pid4, SIGSTOP);
-    }
-
-    pid5 = fork();
-    if (pid5 < 0)
-    {
-        perror("Erro ao criar aplicacao A5");
-        exit(1);
-    }
-    else if (pid5 == 0)
-    {
-        // Processo filho para A5
-        close(fd[0]);
-        dup2(fd[1], 1);
-        close(fd[1]);
-        execl("./app", "app", "4", shmid_str, NULL);
-        perror("Erro ao executar a aplicacao A5");
-        exit(1);
-    }
-    else
-    {
-        processos[4].pid = pid5;
-        kill(pid5, SIGSTOP);
-    }
-
-    pid6 = fork();
-    if (pid6 < 0)
-    {
-        perror("Erro ao criar aplicacao A6");
-        exit(1);
-    }
-    else if (pid6 == 0)
-    {
-        // Processo filho para A6
-        close(fd[0]);
-        dup2(fd[1], 1);
-        close(fd[1]);
-        execl("./app", "app", "5", shmid_str, NULL);
-        perror("Erro ao executar a aplicacao A6");
-        exit(1);
-    }
-    else
-    {
-        processos[5].pid = pid6;
-        kill(pid6, SIGSTOP);
-    }
-
-    pid7 = fork();
-    if (pid7 < 0)
+    // Cria o processo InterControllerSim
+    int pidInter = fork();
+    if (pidInter < 0)
     {
         perror("Erro ao criar InterControllerSim");
         exit(1);
     }
-    else if (pid7 == 0)
+    else if (pidInter == 0)
     {
-        // Processo filho para InterControllerSim
         close(fd[0]);
         dup2(fd[1], 1);
         close(fd[1]);
@@ -301,22 +214,11 @@ int main(void)
         perror("Erro ao executar o InterControllerSim");
         exit(1);
     }
-
     // Criou todos os filhos!! 
     close(fd[1]);
     dup2(fd[0], 0);
     close(fd[0]);
-    // Estruturas da Etapa 7:
-    // buffer[i] guarda o ultimo PC enviado pelo processo i para o seu parceiro (i ^ 1)
-    int buffer[6] = {0};
-
-    // Filas FIFO para processos bloqueados em chamadas de sistema
-    int filaLeitura[6];
-    int tamLeitura = 0;
-
-    int filaEscrita[6];
-    int tamEscrita = 0;
-
+    
     int msg;
 
     while (1)
@@ -337,11 +239,9 @@ int main(void)
             break;
         }
 
-        if (msg == 0) // IRQ0: Fim da fatia de tempo (Time-slice)
+        if (msg == 0)
         {
             printf("[Kernel] IRQ0 recebido\n");
-
-            // Se tem alguem executando, interrompe e coloca como PRONTO
             if (atual != -1)
             {
                 kill(processos[atual].pid, SIGSTOP);
@@ -350,107 +250,114 @@ int main(void)
                     processos[atual].estado = PRONTO;
                 }
             }
-
-            // Seleciona o proximo processo PRONTO (Round-Robin)
-            int proximo = escolherProximoPronto(processos, atual);
-            if (proximo != -1)
-            {
-                atual = proximo;
-                processos[atual].estado = EXECUTANDO;
-                printf("[Kernel] A%d executando (pc=%d)\n", atual + 1, processos[atual].pc);
-                kill(processos[atual].pid, SIGCONT);
-            }
-            else
-            {
-                atual = -1; // Nenhum processo pronto no momento
-            }
+            escalonarProximo();
         }
-        else if (msg == 1) // IRQ1: Fim de operacao de leitura em pipe
+                else if (msg == 1)
         {
-            printf("[Kernel] IRQ1 recebido\n");
-            if (tamLeitura > 0)
+            printf("[Kernel] IRQ1 (D1) recebido\n");
+            if (tamD1 > 0)
             {
-                // Tira o primeiro processo da fila FIFO de leitura
-                int j = filaLeitura[0];
-                for (int k = 0; k < tamLeitura - 1; k++)
-                {
-                    filaLeitura[k] = filaLeitura[k + 1];
-                }
-                tamLeitura--;
-
-                // Entrega o dado do parceiro (j ^ 1)
-                int parceiro = j ^ 1;
-                processos[j].n = buffer[parceiro];
-                buffer[parceiro] = 0; // Consumido (evita releitura; se parceiro nao escreveu, e 0 como no NO_WAIT)
+                int j = filaD1[0];
+                for (int k = 0; k < tamD1 - 1; k++) filaD1[k] = filaD1[k + 1];
+                tamD1--;
 
                 processos[j].opPendente = NENHUM;
+                processos[j].dispositivo = SEM_DISPOSITIVO;
                 processos[j].estado = PRONTO;
-                printf("[Kernel] A%d desbloqueado da LEITURA (recebeu N=%d de A%d, agora PRONTO)\n", 
-                       j + 1, processos[j].n, parceiro + 1);
+                printf("[Kernel] A%d desbloqueado de D1 (PRONTO)\n", j + 1);
             }
         }
-        else if (msg == 2) // IRQ2: Fim de operacao de escrita em pipe
+        else if (msg == 2)
         {
-            printf("[Kernel] IRQ2 recebido\n");
-            if (tamEscrita > 0)
+            printf("[Kernel] IRQ2 (D2) recebido\n");
+            if (tamD2 > 0)
             {
-                // Tira o primeiro processo da fila FIFO de escrita
-                int j = filaEscrita[0];
-                for (int k = 0; k < tamEscrita - 1; k++)
-                {
-                    filaEscrita[k] = filaEscrita[k + 1];
-                }
-                tamEscrita--;
+                int j = filaD2[0];
+                for (int k = 0; k < tamD2 - 1; k++) filaD2[k] = filaD2[k + 1];
+                tamD2--;
 
-                // Grava o PC no buffer do canal de j
-                buffer[j] = processos[j].pc;
                 processos[j].opPendente = NENHUM;
+                processos[j].dispositivo = SEM_DISPOSITIVO;
                 processos[j].estado = PRONTO;
-                printf("[Kernel] A%d desbloqueado da ESCRITA (escreveu PC=%d no buffer, agora PRONTO)\n", 
-                       j + 1, buffer[j]);
+                printf("[Kernel] A%d desbloqueado de D2 (PRONTO)\n", j + 1);
             }
         }
-        else if (msg >= 10) // Syscall vinda de uma aplicacao (msg = 10 + i)
+        else if (msg == 3)
+        {
+            printf("[Kernel] IRQ3 (Swap) recebido\n");
+            int j = mm_on_irq3();
+            if (j != -1)
+            {
+                processos[j].opPendente = NENHUM;
+                processos[j].dispositivo = SEM_DISPOSITIVO;
+                processos[j].estado = PRONTO;
+                printf("[Kernel] A%d desbloqueado do SWAP (PRONTO)\n", j + 1);
+            }
+        }
+        else if (msg >= 10 && msg < 10 + NUM_APPS)
         {
             int i = msg - 10;
-            if (i >= 0 && i < 6)
+            kill(processos[i].pid, SIGSTOP);
+            processos[i].estado = BLOQUEADO;
+
+            if (processos[i].dispositivo == D1)
             {
-                // Bloqueia imediatamente o processo requisitante
-                kill(processos[i].pid, SIGSTOP);
+                processos[i].acessosD1++;
+                filaD1[tamD1++] = i;
+                printf("[Kernel] Syscall D1 de A%d (BLOQUEADO)\n", i + 1);
+            }
+            else if (processos[i].dispositivo == D2)
+            {
+                processos[i].acessosD2++;
+                filaD2[tamD2++] = i;
+                printf("[Kernel] Syscall D2 de A%d (BLOQUEADO)\n", i + 1);
+            }
+
+            if (i == atual)
+            {
+                atual = -1;
+                escalonarProximo();
+            }
+        }
+        else if (msg >= 20 && msg < 20 + NUM_APPS)
+        {
+            int i = msg - 20;
+            kill(processos[i].pid, SIGSTOP);
+
+            char op = (processos[i].opPendente == ESCRITA) ? 'W' : 'R';
+            int res = mm_access(i, processos[i].mem, op, processos[i].pc);
+
+            if (res == PAGE_FAULT)
+            {
                 processos[i].estado = BLOQUEADO;
-
-                if (processos[i].opPendente == LEITURA)
-                {
-                    processos[i].acessosLeitura++;
-                    printf("[Kernel] Syscall LEITURA de A%d (BLOQUEADO na fila)\n", i + 1);
-                    filaLeitura[tamLeitura++] = i;
-                }
-                else if (processos[i].opPendente == ESCRITA)
-                {
-                    processos[i].acessosEscrita++;
-                    printf("[Kernel] Syscall ESCRITA de A%d (BLOQUEADO na fila, valor pc=%d)\n", i + 1, processos[i].pc);
-                    filaEscrita[tamEscrita++] = i;
-                }
-
-                // Se o processo que chamou syscall era o que estava rodando na CPU, escalona o proximo
+                processos[i].dispositivo = SWAP;
+                printf("[Kernel] Page Fault de A%d (p=%d, op=%c) -> BLOQUEADO em SWAP\n",
+                       i + 1, processos[i].mem, op);
                 if (i == atual)
                 {
                     atual = -1;
-                    int proximo = escolherProximoPronto(processos, atual);
-                    if (proximo != -1)
-                    {
-                        atual = proximo;
-                        processos[atual].estado = EXECUTANDO;
-                        printf("[Kernel] A%d executando (pc=%d)\n", atual + 1, processos[atual].pc);
-                        kill(processos[atual].pid, SIGCONT);
-                    }
+                    escalonarProximo();
+                }
+            }
+            else // HIT ou FREE_FRAME
+            {
+                processos[i].opPendente = NENHUM;
+                processos[i].dispositivo = SEM_DISPOSITIVO;
+                if (i == atual)
+                {
+                    processos[i].estado = EXECUTANDO;
+                    kill(processos[i].pid, SIGCONT);
+                }
+                else
+                {
+                    processos[i].estado = PRONTO;
                 }
             }
         }
     }
-
-    kill(pid7, SIGKILL);
-    waitpid(pid7, NULL, 0);
+    mm_print_state();
+    kill(pidInter, SIGKILL);
+    waitpid(pidInter, NULL, 0);
     // Liberar a memoria compartilhada
     shmdt(processos);
     shmctl(shmid, IPC_RMID, NULL);

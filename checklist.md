@@ -24,35 +24,35 @@
 - [x] Gerar a IRQ3 (`irq = 3`)
 
 ## 4. `memory_manager.h` / `.c` (novo)
-- [ ] Structs `PageTableEntry`, `Frame` e `SwapRequest` (com `op` e `pc`)
-- [ ] Constantes `HIT`, `FREE_FRAME`, `PAGE_FAULT`
-- [ ] Estado `static`: `TP`, `RAM`, `RAM_free`, `Sw_Queue`, `tamSw`, `pageFaults[]`, `pageFaultsSujos[]`
-- [ ] `mm_init(usarGlobal)`: zerar as estruturas e escolher o ponteiro `substitute`
-- [ ] `mm_access`, nos casos:
-  - [ ] HIT: atualizar `when`, e `modifyBit` se a op for W
-  - [ ] Quadro livre: alocar e retornar `FREE_FRAME`
-  - [ ] Sem quadro livre: chamar `substitute()`, invalidar a vítima na TP do dono, reservar o quadro, enfileirar com `counter = suja`, contar o PF sujo
-- [ ] `mm_on_irq3`: se `counter > 0`, decrementar e mandar a requisição para o final da fila; senão validar a TP e retornar o pid
-- [ ] `escolherVitima`: pular quadros livres e em trânsito (TP inválida); preferir M=0 e, depois, o menor `when`
-- [ ] `local_substitute(pid)`, com fallback global quando o Ax não tem quadros
-- [ ] `global_substitute(pid)`
-- [ ] `mm_release_process(pid)`
-- [ ] `mm_print_state()`: PF e PF sujos por processo, TPs, os 32 quadros e a `Sw_Queue`
+- [x] Structs `PageTableEntry`, `Frame` e `SwapRequest` (com `op` e `pc`)
+- [x] Constantes `HIT`, `FREE_FRAME`, `PAGE_FAULT`
+- [x] Estado `static`: `TP`, `RAM`, `RAM_free`, `Sw_Queue`, `tamSw`, `pageFaults[]`, `pageFaultsSujos[]`
+- [x] `mm_init(usarGlobal)`: zerar as estruturas e escolher o ponteiro `substitute`
+- [x] `mm_access`, nos casos:
+  - [x] HIT: atualizar `when`, e `modifyBit` se a op for W
+  - [x] Quadro livre: alocar e retornar `FREE_FRAME`
+  - [x] Sem quadro livre: chamar `substitute()`, invalidar a vítima na TP do dono, reservar o quadro, enfileirar com `counter = suja`, contar o PF sujo
+- [x] `mm_on_irq3`: se `counter > 0`, decrementar e mandar a requisição para o final da fila; senão validar a TP e retornar o pid
+- [x] `escolherVitima`: pular quadros livres e em trânsito (TP inválida); preferir M=0 e, depois, o menor `when`
+- [x] `local_substitute(pid)`, com fallback global quando o Ax não tem quadros
+- [x] `global_substitute(pid)`
+- [x] `mm_release_process(pid)`
+- [x] `mm_print_state()`: PF e PF sujos por processo, TPs, os 32 quadros e a `Sw_Queue`
 
 ## 5. `kernelSim.c`
-- [ ] Incluir `common.h` e `memory_manager.h`, removendo as structs locais
-- [ ] Trocar todos os `6` por `NUM_APPS`
-- [ ] Ler `argv[1]` (`local` ou `global`) e chamar `mm_init`
-- [ ] (Opcional) Fazer os forks dentro de um `for`
-- [ ] Extrair a função `escalonarProximo()`
-- [ ] `filaLeitura`/`filaEscrita` → `filaD1`/`filaD2`, removendo `buffer` e `n`
-- [ ] Tornar `filaD1` e `filaD2` globais, para o Ctrl+Z conseguir imprimi-las
-- [ ] IRQ1/IRQ2: desenfileirar e fazer `opPendente = NENHUM`, `dispositivo = SEM_DISPOSITIVO`, `estado = PRONTO`
-- [ ] Syscall `10 + i`: limitar a faixa a `< 10 + NUM_APPS`, enfileirar pelo dispositivo e contar D1/D2
-- [ ] Access `20 + i`: SIGSTOP e `mm_access`; em page fault, bloquear em SWAP; em hit ou quadro livre, liberar e dar SIGCONT se for o `atual`
-- [ ] IRQ3: `mm_on_irq3`, e deixar o processo devolvido como PRONTO
-- [ ] Chamar `mm_release_process` em `verificarTerminados`
-- [ ] Chamar `mm_print_state()` ao encerrar (relatório final)
+- [x] Incluir `common.h` e `memory_manager.h`, removendo as structs locais
+- [x] Trocar todos os `6` por `NUM_APPS`
+- [x] Ler `argv[1]` (`local` ou `global`) e chamar `mm_init`
+- [x] (Opcional) Fazer os forks dentro de um `for`
+- [x] Extrair a função `escalonarProximo()`
+- [x] `filaLeitura`/`filaEscrita` → `filaD1`/`filaD2`, removendo `buffer` e `n`
+- [x] Tornar `filaD1` e `filaD2` globais, para o Ctrl+Z conseguir imprimi-las
+- [x] IRQ1/IRQ2: desenfileirar e fazer `opPendente = NENHUM`, `dispositivo = SEM_DISPOSITIVO`, `estado = PRONTO`
+- [x] Syscall `10 + i`: limitar a faixa a `< 10 + NUM_APPS`, enfileirar pelo dispositivo e contar D1/D2
+- [x] Access `20 + i`: SIGSTOP e `mm_access`; em page fault, bloquear em SWAP; em hit ou quadro livre, liberar e dar SIGCONT se for o `atual`
+- [x] IRQ3: `mm_on_irq3`, e deixar o processo devolvido como PRONTO
+- [x] Chamar `mm_release_process` em `verificarTerminados`
+- [x] Chamar `mm_print_state()` ao encerrar (relatório final)
 
 ## 6. Ctrl+Z (`tabelaProcessos`)
 - [ ] Colunas: A1..A5, PID, PC, mem, Estado, Dispositivo, Op, D1, D2
