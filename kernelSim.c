@@ -86,35 +86,46 @@ void escalonarProximo(void){
 // Essa função aqui vai ser usada como sigtstp handler
 void tabelaProcessos(int sig)
 {
-    printf("\n[Kernel] Tabela de Processos (PCB):\n\n");
-    printf("PID | PC | N | Estado | OpPendente | Dispositivo | AcessosLeitura | AcessosEscrita\n");
-    printf("--------------------------------------------------------------------\n");
-    for (int i = 0; i < 6; i++)
+    (void)sig;
+    printf("\n===== ESTADO DO KERNEL (Ctrl+Z) =====\n");
+    printf("App |  PID  | PC | mem |   Estado   | Dispositivo |    Op    | D1 | D2\n");
+    printf("-----------------------------------------------------------------------\n");
+
+    for (int i = 0; i < NUM_APPS; i++)
     {
-        char dispositivo[20];
-        if(processos[i].estado == BLOQUEADO)
-        {
-            snprintf(dispositivo, sizeof(dispositivo), "pipe%d", i/2 + 1);
-        }
-        else
-        {
-            snprintf(dispositivo, sizeof(dispositivo), "-");
-        }
-        printf("%3d | %2d | %d | %7s | %10s | %20s | %14d | %15d\n",
-               processos[i].pid,
-               processos[i].pc,
-               processos[i].n,
-               (processos[i].estado == PRONTO) ? "PRONTO" :
-               (processos[i].estado == BLOQUEADO) ? "BLOQUEADO" :
-               (processos[i].estado == EXECUTANDO) ? "EXECUTANDO" : "TERMINADO",
-               (processos[i].opPendente == NENHUM) ? "NENHUM" :
-               (processos[i].opPendente == LEITURA) ? "LEITURA" : "ESCRITA",
-               dispositivo,
-               processos[i].acessosLeitura,
-               processos[i].acessosEscrita);
+        const char *est = (processos[i].estado == PRONTO)     ? "PRONTO" :
+                          (processos[i].estado == BLOQUEADO)  ? "BLOQUEADO" :
+                          (processos[i].estado == EXECUTANDO) ? "EXECUTANDO" : "TERMINADO";
+
+        const char *op  = (processos[i].opPendente == NENHUM)  ? "-" :
+                          (processos[i].opPendente == LEITURA) ? "LEITURA" :
+                          (processos[i].opPendente == ESCRITA) ? "ESCRITA" : "EXECUCAO";
+
+        const char *disp = (processos[i].dispositivo == D1)   ? "D1" :
+                           (processos[i].dispositivo == D2)   ? "D2" :
+                           (processos[i].dispositivo == SWAP) ? "SWAP" : "-";
+
+        printf(" A%d | %5d | %2d | %3d | %-10s | %-11s | %-8s | %2d | %2d\n",
+               i + 1, processos[i].pid, processos[i].pc, processos[i].mem,
+               est, disp, op, processos[i].acessosD1, processos[i].acessosD2);
     }
+
+    printf("\n--- Filas de E/S ---\n");
+    printf("D1_Queue:");
+    if (tamD1 == 0) printf(" (vazia)");
+    for (int i = 0; i < tamD1; i++) printf(" A%d", filaD1[i] + 1);
+    printf("\n");
+
+    printf("D2_Queue:");
+    if (tamD2 == 0) printf(" (vazia)");
+    for (int i = 0; i < tamD2; i++) printf(" A%d", filaD2[i] + 1);
+    printf("\n");
+
+    mm_print_state();
+    fflush(stdout);
+
     raise(SIGSTOP);
-    for (int i = 0; i < 6; i++)
+    for (int i = 0; i < NUM_APPS; i++)
     {
         if (i != atual && processos[i].estado != TERMINADO)
         {
@@ -154,7 +165,12 @@ int main(int argc, char *argv[])
         perror("Erro ao anexar memoria compartilhada com shmat");
         exit(1);
     }
-    signal(SIGTSTP, tabelaProcessos);
+    struct sigaction sa;
+    sa.sa_handler = tabelaProcessos;
+    sigemptyset(&sa.sa_mask);
+    sa.sa_flags = SA_RESTART;
+    sigaction(SIGTSTP, &sa, NULL);
+    
     char shmid_str[20];
     sprintf(shmid_str, "%d", shmid);
     // 3. Inicializar cada posicao da tabela de processos (PCB)

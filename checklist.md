@@ -55,15 +55,15 @@
 - [x] Chamar `mm_print_state()` ao encerrar (relatório final)
 
 ## 6. Ctrl+Z (`tabelaProcessos`)
-- [ ] Colunas: A1..A5, PID, PC, mem, Estado, Dispositivo, Op, D1, D2
-- [ ] Trocar `"pipe%d"` pelo campo `dispositivo`
-- [ ] Chamar `mm_print_state()`
-- [ ] Imprimir `filaD1` e `filaD2`
-- [ ] Se o `read` falhar depois do `fg`, trocar por `sigaction` com `SA_RESTART`
+- [x] Colunas: A1..A5, PID, PC, mem, Estado, Dispositivo, Op, D1, D2
+- [x] Trocar `"pipe%d"` pelo campo `dispositivo`
+- [x] Chamar `mm_print_state()`
+- [x] Imprimir `filaD1` e `filaD2`
+- [x] Se o `read` falhar depois do `fg`, trocar por `sigaction` com `SA_RESTART`
 
 ## 7. Makefile
-- [ ] Alvos `all`, `kernelSim` (junto com `memory_manager.c`), `app`, `interController`, `clean`
-- [ ] Repassar `-DMAX=$(MAX)` na compilação
+- [x] Alvos `all`, `kernelSim` (junto com `memory_manager.c`), `app`, `interController`, `clean`
+- [x] Repassar `-DMAX=$(MAX)` na compilação
 
 ## 8. Testes
 - [ ] Teste de fumaça com `MAX=20` (os primeiros 32 PF ocupam quadros livres)
