@@ -9,15 +9,15 @@
 - [x] Mover `Processo` para cá: tirar `n` e acrescentar `mem`, `dispositivo`, `acessosD1`, `acessosD2`
 
 ## 2. `app.c`
-- [ ] Remover as structs locais e incluir `common.h`
-- [ ] `chamar_syscall(Dispositivo dx, OpPendente op)`, sem o parâmetro `N`
-- [ ] Criar `chamar_access(int mem, OpPendente op)`, que envia o evento `20 + indice`
-- [ ] Começar com `PC = 0` (para rodar exatamente `MAX` iterações)
-- [ ] Sortear a `mem` inicial e chamar `chamar_access` antes do loop
-- [ ] 30% de chance de trocar de página, e só chamar `access` se a página for **diferente** da atual
-- [ ] Op da memória: `mem % 2` → R, senão W
-- [ ] Syscall de dispositivo com 15% de chance: `d % 2` → D1/D2; `d % 3` → R/W/X
-- [ ] Garantir que nenhum `printf` vá para o stdout do app (o stdout é o pipe)
+- [x] Remover as structs locais e incluir `common.h`
+- [x] `chamar_syscall(Dispositivo dx, OpPendente op)`, sem o parâmetro `N`
+- [x] Criar `chamar_access(int mem, OpPendente op)`, que envia o evento `20 + indice`
+- [x] Começar com `PC = 0` (para rodar exatamente `MAX` iterações)
+- [x] Sortear a `mem` inicial e chamar `chamar_access` antes do loop
+- [x] 30% de chance de trocar de página, e só chamar `access` se a página for **diferente** da atual
+- [x] Op da memória: `mem % 2` → R, senão W
+- [x] Syscall de dispositivo com 15% de chance: `d % 2` → D1/D2; `d % 3` → R/W/X
+- [x] Garantir que nenhum `printf` vá para o stdout do app (o stdout é o pipe)
 
 ## 3. `interController.c`
 - [ ] `P1 10`, `P2 5`, `P3 50`

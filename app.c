@@ -10,10 +10,12 @@ Processo *processos = NULL;
 int indice = 0;
 
 // Funcao de syscall emulada (Etapa 6)
-void chamar_syscall(OpPendente op, int *N)
+void chamar_syscall(OpPendente op, Dispositivo dx)
 {
     // 1. Grava a operacao pendente no PCB da memoria compartilhada
     processos[indice].opPendente = op;
+
+    processos[indice].dispositivo = dx;
 
     // 2. Notifica o KernelSim via pipe (evento = 10 + indice do processo)
     int evento = 10 + indice;
@@ -26,10 +28,19 @@ void chamar_syscall(OpPendente op, int *N)
         usleep(1000);
     }
 
-    // 4. Se a operacao foi leitura, atualiza a variavel local N com o valor recebido no PCB
-    if (op == LEITURA)
+}
+
+void chamar_access(int mem, OpPendente op)
+{
+    processos[indice].mem = mem;
+    processos[indice].opPendente = op;
+    
+    int evento = 20 + indice;
+    write(1, &evento, sizeof(int));
+
+    while (processos[indice].opPendente != NENHUM)
     {
-        *N = processos[indice].n;
+        usleep(1000);
     }
 }
 
@@ -53,8 +64,9 @@ int main(int argc, char *argv[])
     // Semente aleatoria baseada no PID para garantir sequencias unicas por processo
     srand(getpid());
 
-    int PC = 1;
-    int N = 0;
+    int PC = 0;
+    int mem = rand() % NUM_PAGES; // Escolhe uma pagina aleatoria para acessar
+    chamar_access(mem, (mem % 2) ? LEITURA : ESCRITA);
 
     // Loop do processo de aplicacao
     while (PC < MAX)
@@ -64,20 +76,26 @@ int main(int argc, char *argv[])
 
         usleep(500000);
 
-        // Sorteio de 15% de probabilidade de disparar uma syscall
-        int d = rand() % 100 + 1;
-        if (d < 15)
+        int p = rand() % 100;
+        if (p < 30) // 30% de chance de mudar a pagina de memoria acessada
         {
-            if (d % 2 != 0) // d impar: leitura (recv)
+            int novaMem = rand() % NUM_PAGES;
+            if (novaMem != mem)
             {
-                chamar_syscall(LEITURA, &N);
-            }
-            else            // d par: escrita (send)
-            {
-                chamar_syscall(ESCRITA, &N);
+                mem = novaMem;
+                chamar_access(mem, (mem % 2) ? LEITURA : ESCRITA);
             }
         }
 
+
+        // Sorteio de 15% de probabilidade de disparar uma syscall
+        int d = rand() % 100;
+        if (d < 15)
+        {
+            Dispositivo dx = (d % 2) ? D1 : D2;
+            OpPendente op = (d % 3 == 1) ? LEITURA : (d % 3 == 2) ? ESCRITA : EXECUCAO;
+            chamar_syscall(op, dx);
+        }
         usleep(500000);
     }
 
