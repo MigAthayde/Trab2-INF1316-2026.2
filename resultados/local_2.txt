@@ -1,0 +1,3022 @@
+Inicializando kernelSim (politica: local)...
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=0)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=0)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=0)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=0)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=0)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=1)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=1)
+[Kernel] Syscall D1 de A2 (BLOQUEADO)
+[Kernel] A1 executando (pc=2)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=1)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=1)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=1)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=2)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=2)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=2)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=1)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=3)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=3)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=3)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=2)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=4)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=4)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=3)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=2)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=4)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=4)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=4)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=3)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A2 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=5)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=1)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=5)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=5)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=4)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A5 (BLOQUEADO)
+[Kernel] A1 executando (pc=5)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=1)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=6)
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] A1 executando (pc=6)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=2)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=5)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=4)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=6)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=3)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=6)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=4)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=7)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=3)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=6)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=7)
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=8)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=4)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=6)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=7)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=5)
+[Kernel] Syscall D2 de A5 (BLOQUEADO)
+[Kernel] A1 executando (pc=9)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=5)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=7)
+[Kernel] Syscall D1 de A2 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=8)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=10)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=7)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=8)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=10)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=8)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=9)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A2 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=11)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=6)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=9)
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] A1 executando (pc=11)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=7)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=9)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=12)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=8)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=10)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=12)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=9)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=9)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=11)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=13)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] A2 executando (pc=9)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=9)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=11)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=10)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=10)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=12)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=11)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=11)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=13)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=11)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=12)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=13)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=12)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=12)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=14)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=13)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=13)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=15)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=14)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=14)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=16)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=15)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=14)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=17)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=16)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A5 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=15)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=18)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=5)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=16)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=16)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=19)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=5)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=17)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=17)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=19)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=6)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=17)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=18)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=20)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=6)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=18)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A5 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=18)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] A2 executando (pc=19)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=21)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=19)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=22)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=20)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=23)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] A2 executando (pc=21)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=22)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=19)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=22)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=20)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=22)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=20)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=23)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=23)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=21)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=24)
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A2 executando (pc=24)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=22)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=25)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=22)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=26)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A2 (BLOQUEADO)
+[Kernel] A3 executando (pc=23)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=24)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=24)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=25)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=25)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=25)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=26)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=13)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=26)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=14)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=27)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=14)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=28)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=28)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=28)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=29)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=30)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=30)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=31)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=31)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=31)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=32)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=32)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=33)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=33)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=34)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=34)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=35)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=36)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=36)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=37)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=37)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=38)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=38)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=39)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=39)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=40)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=40)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=41)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=41)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=42)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=42)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=43)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=43)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=44)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=44)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=45)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=45)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=46)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=46)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=47)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=47)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=48)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=48)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=49)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=49)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=50)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=50)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=51)
+[Kernel] Syscall D2 de A3 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A5 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=7)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=8)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=8)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=9)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=9)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=24)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=9)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=25)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=10)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=26)
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] A5 executando (pc=10)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=11)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=11)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=12)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=12)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=13)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=13)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=14)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=14)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=15)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=26)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=15)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=26)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=16)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=16)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=17)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=18)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=18)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=19)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=19)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=20)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=20)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=20)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A2 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=26)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=21)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A5 (BLOQUEADO)
+[Kernel] A2 executando (pc=26)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=27)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=28)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=28)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=21)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=29)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=22)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=30)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=22)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=30)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=23)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=31)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=23)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=15)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A3 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=32)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=51)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=24)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=15)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=33)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=51)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=25)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=16)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=33)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A2 (BLOQUEADO)
+[Kernel] A1 executando (pc=17)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=52)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=26)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=17)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=53)
+[Kernel] Page Fault de A3 (p=12, op=W) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=18)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=27)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=18)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=53)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=28)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=19)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=54)
+[Kernel] Page Fault de A1 (p=14, op=W) -> BLOQUEADO em SWAP
+[Kernel] Page Fault de A3 (p=2, op=W) -> BLOQUEADO em SWAP
+[Kernel] A5 executando (pc=29)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=29)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=20)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=30)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] Page Fault de A5 (p=12, op=W) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=20)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=54)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=30)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A5 (BLOQUEADO)
+[Kernel] A3 executando (pc=54)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=55)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] Page Fault de A3 (p=4, op=W) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=21)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=22)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=55)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=57)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=57)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=58)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A3 (p=13, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=58)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A2 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=27)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=34)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=59)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A3 (p=0, op=W) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=27)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=59)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=28)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=60)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] Syscall D2 de A3 (BLOQUEADO)
+[Kernel] A1 executando (pc=22)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=36)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=29)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=23)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=37)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=30)
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=23)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=38)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] Page Fault de A2 (p=7, op=R) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=24)
+[Kernel] Page Fault de A1 (p=15, op=R) -> BLOQUEADO em SWAP
+[Kernel] A4 executando (pc=30)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=31)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=38)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A1, p15) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=31)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=24)
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=39)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=2, op=W) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=25)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=25)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=26)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] A2 executando (pc=39)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=39)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=40)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=40)
+[Kernel] Page Fault de A2 (p=0, op=W) -> BLOQUEADO em SWAP
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A2, p0) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=32)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=33)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=33)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=40)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=34)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=41)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=35)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=42)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=12, op=W) -> BLOQUEADO em SWAP
+[Kernel] A4 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=36)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A2, p12) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=37)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=42)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=37)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A2 executando (pc=43)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=43)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=44)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=44)
+[Kernel] Page Fault de A2 (p=13, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A2, p13) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=44)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=45)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=45)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=46)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=3, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=46)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=46)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=47)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=48)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=48)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=49)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=49)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=50)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=26)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=50)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=27)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=5, op=R) -> BLOQUEADO em SWAP
+[Kernel] Page Fault de A1 (p=6, op=W) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=51)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=51)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=52)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=27)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=53)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=28)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=53)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=29)
+[Kernel] Syscall D1 de A2 (BLOQUEADO)
+[Kernel] Page Fault de A1 (p=11, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A5 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=30)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A2 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A1, p11) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=54)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=31)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=29)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] A2 executando (pc=55)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=31)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=55)
+[Kernel] Page Fault de A5 (p=15, op=R) -> BLOQUEADO em SWAP
+[Kernel] Page Fault de A2 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=32)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=32)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=57)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=33)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=58)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=34)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=58)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A2 (BLOQUEADO)
+[Kernel] A1 executando (pc=29)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=29)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=29)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=36)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=30)
+[Kernel] Page Fault de A1 (p=12, op=W) -> BLOQUEADO em SWAP
+[Kernel] A5 executando (pc=37)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=37)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=30)
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] A5 executando (pc=38)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=38)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=39)
+[Kernel] Page Fault de A5 (p=7, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=39)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=39)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A3 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=60)
+[Kernel] Page Fault de A5 (p=2, op=W) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=60)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=40)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=61)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=40)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=62)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=41)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=63)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=42)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=64)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=42)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=65)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=43)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=66)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=44)
+[Kernel] Page Fault de A5 (p=4, op=W) -> BLOQUEADO em SWAP
+[Kernel] A3 executando (pc=66)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=67)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=37)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=44)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=67)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=37)
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] A3 executando (pc=68)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=44)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A2 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=59)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=68)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A3 (p=3, op=R) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=59)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=45)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=60)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A2 (BLOQUEADO)
+[Kernel] A3 executando (pc=68)
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] A5 executando (pc=46)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=46)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=47)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=47)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=48)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=48)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=49)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=30)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=49)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=30)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A1 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] A4 executando (pc=38)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=50)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A1, p9) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=38)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=51)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A2 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=31)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=60)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=38)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=52)
+[Kernel] Syscall D2 de A5 (BLOQUEADO)
+[Kernel] A1 executando (pc=32)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=61)
+[Kernel] Page Fault de A2 (p=3, op=R) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=33)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=39)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=33)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=61)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=40)
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=34)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=61)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=62)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=62)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=63)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=68)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=64)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] Syscall D2 de A2 (BLOQUEADO)
+[Kernel] A1 executando (pc=35)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=69)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=36)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=69)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=37)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A1 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] A3 executando (pc=70)
+[Kernel] Page Fault de A3 (p=13, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=37)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=38)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=38)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] A3 executando (pc=70)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=70)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=71)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=72)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=38)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=72)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=38)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A5 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=72)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=52)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=39)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=73)
+[Kernel] Syscall D2 de A3 (BLOQUEADO)
+[Kernel] A1 executando (pc=40)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=52)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=40)
+[Kernel] Page Fault de A5 (p=13, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=41)
+[Kernel] Page Fault de A1 (p=7, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=53)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] Syscall D2 de A5 (BLOQUEADO)
+[Kernel] A1 executando (pc=41)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=40)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=41)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=41)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=42)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A2 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=41)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=64)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=42)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=41)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=64)
+[Kernel] Page Fault de A1 (p=3, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=43)
+[Kernel] Page Fault de A4 (p=15, op=R) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=65)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=66)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=66)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=66)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=42)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=67)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] Page Fault de A2 (p=7, op=R) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=43)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=43)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] Page Fault de A1 (p=15, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=67)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=44)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A4 (p=2, op=W) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=43)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=68)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] Page Fault de A2 (p=8, op=W) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=43)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=44)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] A4 executando (pc=44)
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=68)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=69)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=69)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=70)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=70)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=71)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A3 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=73)
+[Kernel] Page Fault de A2 (p=5, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=74)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A2, p5) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=74)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=74)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=71)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=75)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] A2 executando (pc=72)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=72)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=72)
+[Kernel] Syscall D1 de A2 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=75)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=76)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=76)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=77)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=77)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=78)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=78)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=79)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=79)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=80)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=80)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=81)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=81)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=82)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A2 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=72)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=72)
+[Kernel] Syscall D2 de A2 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A5 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=53)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=54)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=54)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=44)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=55)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=45)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=45)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=57)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A5 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=44)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=45)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=45)
+[Kernel] Page Fault de A4 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=45)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A2 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=73)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=45)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=74)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=46)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=75)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=46)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=76)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=3, op=R) -> BLOQUEADO em SWAP
+[Kernel] A4 executando (pc=47)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=48)
+[Kernel] Page Fault de A4 (p=14, op=W) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=76)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=76)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=48)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=77)
+[Kernel] Page Fault de A2 (p=7, op=R) -> BLOQUEADO em SWAP
+[Kernel] A4 executando (pc=48)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=49)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=77)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=49)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=78)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=50)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=78)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=50)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=79)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=51)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A4 (p=5, op=R) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=80)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=80)
+[Kernel] Page Fault de A2 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A4, p5) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=82)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=46)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=83)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=46)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=80)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=83)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=51)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A3 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=47)
+[Kernel] Page Fault de A1 (p=0, op=W) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=80)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=57)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=81)
+[Kernel] Syscall D1 de A2 (BLOQUEADO)
+[Kernel] A3 executando (pc=84)
+[Kernel] Syscall D2 de A3 (BLOQUEADO)
+[Kernel] A5 executando (pc=57)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=58)
+[Kernel] Syscall D1 de A5 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=47)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=48)
+[Kernel] Page Fault de A1 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A1, p9) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=48)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=48)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=49)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=50)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=50)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=51)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A2 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=81)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=51)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=82)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=51)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=52)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=83)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=52)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=53)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=84)
+[Kernel] Page Fault de A2 (p=13, op=R) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=54)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=53)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=54)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=84)
+[Kernel] Page Fault de A1 (p=8, op=W) -> BLOQUEADO em SWAP
+[Kernel] Syscall D2 de A2 (BLOQUEADO)
+[Kernel] A4 executando (pc=54)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=54)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=55)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=55)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=55)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=55)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=56)
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=58)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=58)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=59)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A5 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] A4 executando (pc=56)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=56)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=57)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=57)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=58)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] Page Fault de A4 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] A5 executando (pc=59)
+[Kernel] Syscall D1 de A5 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=58)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=59)
+[Kernel] Page Fault de A4 (p=5, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=59)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=60)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=59)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=60)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=60)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A5 (p=10, op=W) -> BLOQUEADO em SWAP
+[Kernel] A4 executando (pc=61)
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=61)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=60)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=62)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=61)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=62)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=61)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=63)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=62)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=64)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=63)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=65)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=64)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=66)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=65)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=66)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=66)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=67)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=66)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=67)
+[Kernel] Syscall D1 de A5 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=68)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=68)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=69)
+[Kernel] Page Fault de A4 (p=3, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=69)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=70)
+[Kernel] Page Fault de A4 (p=7, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=70)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=71)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=71)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=72)
+[Kernel] Page Fault de A4 (p=13, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A3 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=84)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A2 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=72)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=84)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=85)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=72)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=84)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=86)
+[Kernel] Page Fault de A3 (p=5, op=R) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=85)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=73)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=86)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=11, op=R) -> BLOQUEADO em SWAP
+[Kernel] A3 executando (pc=86)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=73)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=86)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=86)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=74)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A4 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=87)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=87)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=87)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=87)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=74)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=56)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=88)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=88)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=74)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=67)
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=56)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=89)
+[Kernel] Page Fault de A1 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=88)
+[Kernel] IRQ3 (Swap) recebido
+[MM] IRQ3: (A1, p1) vitima suja -> voltou para o fim da Sw_Queue
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=68)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=57)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=89)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=89)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=69)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=57)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=90)
+[Kernel] Page Fault de A1 (p=7, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=90)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=75)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=69)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=58)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] A2 executando (pc=90)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=91)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=75)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=70)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=91)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=92)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=76)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=70)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=92)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=92)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=77)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A3 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=71)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=92)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=77)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=72)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A4 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=93)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=73)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=58)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=94)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=78)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=74)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=59)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=95)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A3 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=93)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=79)
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=59)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=96)
+[Kernel] Page Fault de A1 (p=9, op=R) -> BLOQUEADO em SWAP
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=94)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=75)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] Page Fault de A5 (p=8, op=W) -> BLOQUEADO em SWAP
+[Kernel] A2 executando (pc=97)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=94)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=97)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=95)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=79)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=60)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] A2 executando (pc=98)
+[Kernel] Page Fault de A2 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] A3 executando (pc=96)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=79)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=75)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=96)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=80)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=75)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=60)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=98)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=97)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=81)
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=60)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=99)
+[Kernel] Page Fault de A2 (p=15, op=R) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=61)
+[Kernel] Page Fault de A1 (p=2, op=W) -> BLOQUEADO em SWAP
+[Kernel] A3 executando (pc=97)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=76)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=98)
+[Kernel] Page Fault de A3 (p=1, op=R) -> BLOQUEADO em SWAP
+[Kernel] A5 executando (pc=76)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=77)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=77)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=99)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=78)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=61)
+[Kernel] Syscall D1 de A5 (BLOQUEADO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=100)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A2 (p=4, op=W) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=62)
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=98)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=81)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=79)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A2 desbloqueado do SWAP (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=62)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=100)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=99)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=82)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=80)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Page Fault de A5 (p=15, op=R) -> BLOQUEADO em SWAP
+[Kernel] A1 executando (pc=63)
+[Kernel] IRQ0 recebido
+[Kernel] A2 executando (pc=100)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A5 desbloqueado do SWAP (PRONTO)
+[Kernel] A2 terminou (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=64)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A3 executando (pc=99)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=83)
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=65)
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] A3 executando (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=80)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A3 terminou (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=81)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=81)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=82)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=82)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=83)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=83)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=83)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=84)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=83)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=85)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=84)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=86)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=85)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=86)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=86)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=87)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=86)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=88)
+[Kernel] Syscall D1 de A4 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=65)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A4 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=87)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=88)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=66)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A5 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=88)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=67)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=89)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=68)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=90)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=68)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=90)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=69)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=91)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=70)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=92)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=71)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=92)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=71)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=93)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=72)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=94)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=73)
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] A4 executando (pc=94)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=95)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=95)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=96)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A5 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=89)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=90)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=90)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=91)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=73)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=91)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=74)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=92)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=75)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=93)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=76)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] A5 executando (pc=93)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=94)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=95)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=95)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=95)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=96)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A5 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=96)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=76)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=97)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=76)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=98)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A4 (BLOQUEADO)
+[Kernel] A1 executando (pc=77)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=78)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=78)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=79)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=79)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=80)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=80)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=80)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=81)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=81)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=82)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=82)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=83)
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A5 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=96)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=97)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=97)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=98)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=98)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=99)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=99)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=100)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] A5 executando (pc=100)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A5 terminou (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A4 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=98)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=99)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=99)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=83)
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=84)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A4 executando (pc=100)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A4 terminou (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=85)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=85)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=86)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D2 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] A1 desbloqueado de D2 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=86)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=87)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=87)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=87)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=88)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=88)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=89)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=89)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=90)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=90)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=91)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=91)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=92)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=92)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=93)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=93)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=94)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=94)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=95)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=95)
+[Kernel] IRQ1 (D1) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=96)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=96)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=96)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=97)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=97)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=98)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=98)
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=99)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=100)
+[Kernel] Syscall D1 de A1 (BLOQUEADO)
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] IRQ0 recebido
+[Kernel] IRQ1 (D1) recebido
+[Kernel] A1 desbloqueado de D1 (PRONTO)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=100)
+[Kernel] IRQ0 recebido
+[Kernel] A1 executando (pc=100)
+[Kernel] IRQ2 (D2) recebido
+[Kernel] IRQ3 (Swap) recebido
+[Kernel] A1 terminou (pc=100)
+[Kernel] Todos os processos terminaram. Encerrando kernelSim...
+
+--- Page Faults ---
+A1: PF=26 (2xIRQ3=5)
+A2: PF=26 (2xIRQ3=4)
+A3: PF=19 (2xIRQ3=0)
+A4: PF=22 (2xIRQ3=1)
+A5: PF=22 (2xIRQ3=0)
+Total: PF=115 (2xIRQ3=10)
+
+--- Tabelas de Paginas (entradas validas) ---
+TP A1: (nenhuma)
+TP A2: (nenhuma)
+TP A3: (nenhuma)
+TP A4: (nenhuma)
+TP A5: (nenhuma)
+
+--- RAM (32 quadros) ---
+[00] LIVRE  [01] LIVRE  [02] LIVRE  [03] LIVRE  
+[04] LIVRE  [05] LIVRE  [06] LIVRE  [07] LIVRE  
+[08] LIVRE  [09] LIVRE  [10] LIVRE  [11] LIVRE  
+[12] LIVRE  [13] LIVRE  [14] LIVRE  [15] LIVRE  
+[16] LIVRE  [17] LIVRE  [18] LIVRE  [19] LIVRE  
+[20] LIVRE  [21] LIVRE  [22] LIVRE  [23] LIVRE  
+[24] LIVRE  [25] LIVRE  [26] LIVRE  [27] LIVRE  
+[28] LIVRE  [29] LIVRE  [30] LIVRE  [31] LIVRE  
+
+--- Sw_Queue ---
+(vazia)

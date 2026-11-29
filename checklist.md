@@ -66,18 +66,18 @@
 - [x] Repassar `-DMAX=$(MAX)` na compilação
 
 ## 8. Testes
-- [ ] Teste de fumaça com `MAX=20` (os primeiros 32 PF ocupam quadros livres)
-- [ ] Ver no log uma requisição suja voltar para o fim da `Sw_Queue` (2×IRQ3)
-- [ ] Ctrl+Z com processos executando, pronto, em D1, em D2, em Swap e terminado
-- [ ] Rodar o `fg` e conferir que só o `atual` volta a executar
-- [ ] Todos os processos terminam com PC = `MAX`
+- [x] Teste de fumaça com `MAX=20` (os primeiros 32 PF ocupam quadros livres)
+- [x] Ver no log uma requisição suja voltar para o fim da `Sw_Queue` (2×IRQ3)
+- [x] Ctrl+Z com processos executando, pronto, em D1, em D2, em Swap e terminado
+- [x] Rodar o `fg` e conferir que só o `atual` volta a executar
+- [x] Todos os processos terminam com PC = `MAX`
 
 ## 9. Comparação dos algoritmos
-- [ ] (Opcional) `srand(indice + 1)` no app, para uma comparação justa
-- [ ] 3 a 5 execuções com `local` e salvar as saídas
-- [ ] 3 a 5 execuções com `global` e salvar as saídas
-- [ ] Preencher a tabela do README com PF e 2×IRQ3 por processo e o total
-- [ ] Escrever a análise dos resultados
+- [x] (Opcional) `srand(indice + 1)` no app, para uma comparação justa
+- [x] 3 a 5 execuções com `local` e salvar as saídas
+- [x] 3 a 5 execuções com `global` e salvar as saídas
+- [x] Preencher a tabela do README com PF e 2×IRQ3 por processo e o total
+- [x] Escrever a análise dos resultados
 
 ## 10. README e relatório
 - [ ] Nomes de arquivos e assinaturas corretos

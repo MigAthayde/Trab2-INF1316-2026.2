@@ -224,18 +224,44 @@ Sw_Queue: (A1,7,c=0) (A3,2,c=1)
 
 ## Comparação de page faults
 
-<!-- TODO: preencher com os resultados de várias execuções -->
+### Metodologia
 
-| Processo | Local – PF | Local – 2×IRQ3 | Global – PF | Global – 2×IRQ3 |
-|---|---|---|---|---|
-| A1 | | | | |
-| A2 | | | | |
-| A3 | | | | |
-| A4 | | | | |
-| A5 | | | | |
-| **Total** | | | | |
+- 5 rodadas de cada política, com `MAX = 100` e as probabilidades do enunciado (P1 = 0.1, P2 = 0.05, P3 = 0.5).
+- Para a comparação ser justa, foi usada uma versão temporária do `app.c` com **semente fixa**: `srand(SEED * 100 + indice + 1)`, com `SEED = 1..5`. Com a mesma `SEED`, cada `Ax` gera exatamente a mesma sequência de páginas e de syscalls nas duas políticas, e a diferença de page faults vem só do algoritmo de substituição e da ordem de escalonamento. O código entregue usa `srand(getpid())`.
+- **PF** é o total de page faults. **Subst.** é a parte deles que aconteceu com a RAM cheia e exigiu `substitute()`. Os demais PF ocuparam quadros livres: os 32 iniciais e os que foram liberados quando algum processo terminou. **2×IRQ3** são os PF cuja vítima estava suja.
 
-**Análise:** <!-- TODO: ex.: a política global tende a ter menos page faults no total porque redistribui quadros conforme a demanda, mas pode prejudicar processos que perdem quadros para outros; a local isola os processos, mas desperdiça quadros de processos ociosos. -->
+### Resultados (média das 5 rodadas)
+
+| Processo | Local – PF | Local – Subst. | Local – 2×IRQ3 | Global – PF | Global – Subst. | Global – 2×IRQ3 |
+|---|---|---|---|---|---|---|
+| A1 | 20.6 | 12.0 | 3.4 | 19.2 | 10.8 | 0.6 |
+| A2 | 20.6 | 12.4 | 2.0 | 20.2 | 12.0 | 0.6 |
+| A3 | 20.6 | 12.6 | 2.4 | 19.2 | 11.0 | 0.4 |
+| A4 | 21.0 | 11.0 | 1.2 | 20.8 | 10.2 | 0.8 |
+| A5 | 18.2 | 8.4 | 0.2 | 19.6 | 9.8 | 0.2 |
+| **Total** | **101.0** | **56.4** | **9.2** | **99.0** | **53.8** | **2.6** |
+
+Totais por rodada:
+
+| SEED | Local – PF | Local – Subst. | Local – 2×IRQ3 | Global – PF | Global – Subst. | Global – 2×IRQ3 |
+|---|---|---|---|---|---|---|
+| 1 | 99 | 56 | 16 | 99 | 58 | 8 |
+| 2 | 115 | 70 | 10 | 113 | 68 | 5 |
+| 3 | 99 | 54 | 6 | 95 | 48 | 0 |
+| 4 | 88 | 50 | 6 | 87 | 46 | 0 |
+| 5 | 104 | 52 | 8 | 101 | 49 | 0 |
+
+### Análise
+
+**Total de page faults.** A política global teve um pouco menos de page faults: 99.0 contra 101.0 em média, cerca de 2% a menos. Ela nunca teve mais PF que a local em nenhuma rodada. Nas substituições, a global também teve menos em 4 das 5 rodadas (53.8 contra 56.4 em média). A diferença é pequena porque os primeiros PF de cada processo são inevitáveis nas duas políticas (cerca de 45 por rodada caem em quadros livres) e porque a carga é uniforme: todos os `Ax` sorteiam páginas com a mesma distribuição. A vantagem da global vem de poder tirar quadros de processos que estão parados há muito tempo, por exemplo bloqueados em D2, cuja IRQ2 tem só 5% de chance, e entregá-los ao processo que está pedindo memória. A local mantém esses quadros presos ao dono, mesmo ociosos.
+
+**Páginas sujas (2×IRQ3).** Aqui a diferença é grande: 9.2 contra 2.6 em média, 72% a menos na global, que zerou em 3 das 5 rodadas. O motivo é o tamanho do conjunto de candidatas. Como as páginas ímpares são sempre lidas (M = 0) e as pares sempre escritas (M = 1), o algoritmo prefere vítimas ímpares. Na política local, as candidatas são só os poucos quadros do próprio processo (cerca de 6). É comum que todas sejam pares, e aí a vítima é obrigatoriamente suja. Na global, as candidatas são os 32 quadros, e quase sempre existe alguma página limpa.
+
+**Efeito colateral do critério "limpa primeiro".** Como páginas limpas saem antes, as páginas sujas tendem a ficar presas na RAM, mesmo quando não são acessadas há muito tempo. Com o passar da execução, a RAM vai se enchendo de páginas sujas, e é aí que aparecem as vítimas sujas, inclusive na global (rodadas 1 e 2). É o custo de priorizar a economia de IRQ3.
+
+**Justiça entre processos.** Na global, quem perde quadros nem sempre é quem menos precisa. O `when` guarda o PC do próprio processo, e PCs de processos diferentes não são comparáveis: um processo que ficou muito tempo bloqueado tem PC menor, então suas páginas parecem "mais antigas" e são roubadas primeiro. Isso aparece no A5, o único que teve mais PF na global (19.6) do que na local (18.2). A local evita esse problema, porque compara apenas páginas do mesmo processo.
+
+**Conclusão.** A global reduz um pouco o total de page faults e reduz bastante as substituições com página suja, ou seja, o tempo de espera no swap. A local é mais previsível e isola os processos uns dos outros. Com 5 processos de carga parecida disputando 32 quadros, a global foi a melhor opção.
 
 ## Estrutura do repositório
 
