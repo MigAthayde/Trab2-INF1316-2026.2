@@ -13,6 +13,7 @@
 // VARIÁVEIS GLOBAIS!!!!!
 Processo *processos;
 int atual = -1;
+int pidInter = -1; // PID do InterControllerSim (usado pelo handler do Ctrl+Z)
 int filaD1[NUM_APPS];
 int tamD1 = 0;
 
@@ -87,6 +88,20 @@ void escalonarProximo(void){
 void tabelaProcessos(int sig)
 {
     (void)sig;
+
+    // Pausa explicitamente o InterControllerSim e o processo em execucao.
+    // Assim a simulacao inteira para tanto com Ctrl+Z no terminal (que ja manda
+    // SIGTSTP ao grupo todo) quanto com "kill -TSTP <PID do kernelSim>".
+    // Os demais Ax ja estao parados (prontos ou bloqueados).
+    if (pidInter > 0)
+    {
+        kill(pidInter, SIGSTOP);
+    }
+    if (atual != -1)
+    {
+        kill(processos[atual].pid, SIGSTOP);
+    }
+
     printf("\n===== ESTADO DO KERNEL (Ctrl+Z) =====\n");
     printf("App |  PID  |  PC | mem |   Estado   | Dispositivo |    Op    | D1 | D2 | Sw\n");
     printf("-----------------------------------------------------------------------------\n");
@@ -125,13 +140,25 @@ void tabelaProcessos(int sig)
     mm_print_state();
     fflush(stdout);
 
-    raise(SIGSTOP);
+    raise(SIGSTOP); // o kernel para aqui ate receber SIGCONT (fg ou kill -CONT)
+
+    // Retomada: o "fg" do terminal manda SIGCONT para o grupo todo, entao
+    // re-para quem nao estava executando; "kill -CONT" acorda so o kernel,
+    // entao retoma explicitamente o processo atual e o InterControllerSim.
     for (int i = 0; i < NUM_APPS; i++)
     {
         if (i != atual && processos[i].estado != TERMINADO)
         {
             kill(processos[i].pid, SIGSTOP);
         }
+    }
+    if (atual != -1)
+    {
+        kill(processos[atual].pid, SIGCONT);
+    }
+    if (pidInter > 0)
+    {
+        kill(pidInter, SIGCONT);
     }
 }
 
@@ -216,8 +243,8 @@ int main(int argc, char *argv[])
             kill(pid, SIGSTOP);
         }
     }
-    // Cria o processo InterControllerSim
-    int pidInter = fork();
+    // Cria o processo InterControllerSim!!
+    pidInter = fork();
     if (pidInter < 0)
     {
         perror("Erro ao criar InterControllerSim");
@@ -247,10 +274,10 @@ int main(int argc, char *argv[])
             exit(1);
         }
 
-        // 1. Atualiza quem ja terminou
+        //Atualiza quem ja terminou
         verificarTerminados(processos, &atual);
 
-        // 2. Condicao de saida: todos os 6 processos terminaram?
+        //Condicao de saida: todos os 6 processos terminaram?
         if (verificarTodosTerminaram(processos))
         {
             printf("[Kernel] Todos os processos terminaram. Encerrando kernelSim...\n");

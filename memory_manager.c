@@ -11,9 +11,6 @@ static int pageFaultsSujos[NUM_APPS];
 
 static int (*substitute)(int pid);
 
-//Escolhe o melhor quadro para substituir:
-//dono == -1 -> olha qualquer processo (global)
-//dono >= 0  -> olha só os quadros daquele processo (local)
 static int escolherVitima(int dono)
 {
     int melhor = -1;
