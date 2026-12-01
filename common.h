@@ -24,6 +24,7 @@ typedef struct Processo
     int acessosEscrita;
     int acessosD1;
     int acessosD2;
+    int acessosSwap; // page faults que precisaram ir ao swap (RAM cheia)
 } Processo;
 
 #endif

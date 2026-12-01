@@ -88,8 +88,8 @@ void tabelaProcessos(int sig)
 {
     (void)sig;
     printf("\n===== ESTADO DO KERNEL (Ctrl+Z) =====\n");
-    printf("App |  PID  | PC | mem |   Estado   | Dispositivo |    Op    | D1 | D2\n");
-    printf("-----------------------------------------------------------------------\n");
+    printf("App |  PID  |  PC | mem |   Estado   | Dispositivo |    Op    | D1 | D2 | Sw\n");
+    printf("-----------------------------------------------------------------------------\n");
 
     for (int i = 0; i < NUM_APPS; i++)
     {
@@ -105,9 +105,10 @@ void tabelaProcessos(int sig)
                            (processos[i].dispositivo == D2)   ? "D2" :
                            (processos[i].dispositivo == SWAP) ? "SWAP" : "-";
 
-        printf(" A%d | %5d | %2d | %3d | %-10s | %-11s | %-8s | %2d | %2d\n",
+        printf(" A%d | %5d | %3d | %3d | %-10s | %-11s | %-8s | %2d | %2d | %2d\n",
                i + 1, processos[i].pid, processos[i].pc, processos[i].mem,
-               est, disp, op, processos[i].acessosD1, processos[i].acessosD2);
+               est, disp, op, processos[i].acessosD1, processos[i].acessosD2,
+               processos[i].acessosSwap);
     }
 
     printf("\n--- Filas de E/S ---\n");
@@ -186,6 +187,7 @@ int main(int argc, char *argv[])
         processos[i].acessosEscrita = 0;
         processos[i].acessosD1 = 0;
         processos[i].acessosD2 = 0;
+        processos[i].acessosSwap = 0;
     }
 
     // 4. Preencher o PID de cada processo logo apos o fork correspondente
@@ -347,6 +349,7 @@ int main(int argc, char *argv[])
             {
                 processos[i].estado = BLOQUEADO;
                 processos[i].dispositivo = SWAP;
+                processos[i].acessosSwap++;
                 printf("[Kernel] Page Fault de A%d (p=%d, op=%c) -> BLOQUEADO em SWAP\n",
                        i + 1, processos[i].mem, op);
                 if (i == atual)
