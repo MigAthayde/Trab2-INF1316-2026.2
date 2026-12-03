@@ -41,8 +41,7 @@ static int escolherVitima(int dono)
             PageTableEntry *m     = &TP[RAM[melhor].pid][RAM[melhor].page];
 
             //Prefere pagina limpa (modifyBit == 0); empate decide pelo menor when
-            if (atual->modifyBit < m->modifyBit ||
-               (atual->modifyBit == m->modifyBit && atual->when < m->when))
+            if (atual->modifyBit < m->modifyBit || (atual->modifyBit == m->modifyBit && atual->when < m->when))
             {
                 melhor = i;
             }
@@ -133,7 +132,7 @@ int mm_access(int pid, int page, char op, int pc)
     int zz = substitute(pid);
     int donoAntigo = RAM[zz].pid;
     int pagAntiga  = RAM[zz].page;
-    int suja       = TP[donoAntigo][pagAntiga].modifyBit;
+    int suja = TP[donoAntigo][pagAntiga].modifyBit;
 
     //Invalida a pagina vitima na TP do dono antigo
     TP[donoAntigo][pagAntiga].valid = 0;

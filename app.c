@@ -21,8 +21,6 @@ void chamar_syscall(OpPendente op, Dispositivo dx)
     int evento = 10 + indice;
     write(1, &evento, sizeof(int));
 
-    // 3. Aguarda o KernelSim processar a syscall e liberar (opPendente voltar a NENHUM)
-    // O usleep impede que o compilador otimize o laço e evita consumo excessivo de CPU
     while (processos[indice].opPendente != NENHUM)
     {
         usleep(1000);

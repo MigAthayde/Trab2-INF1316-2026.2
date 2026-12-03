@@ -89,10 +89,6 @@ void tabelaProcessos(int sig)
 {
     (void)sig;
 
-    // Pausa explicitamente o InterControllerSim e o processo em execucao.
-    // Assim a simulacao inteira para tanto com Ctrl+Z no terminal (que ja manda
-    // SIGTSTP ao grupo todo) quanto com "kill -TSTP <PID do kernelSim>".
-    // Os demais Ax ja estao parados (prontos ou bloqueados).
     if (pidInter > 0)
     {
         kill(pidInter, SIGSTOP);
@@ -142,9 +138,6 @@ void tabelaProcessos(int sig)
 
     raise(SIGSTOP); // o kernel para aqui ate receber SIGCONT (fg ou kill -CONT)
 
-    // Retomada: o "fg" do terminal manda SIGCONT para o grupo todo, entao
-    // re-para quem nao estava executando; "kill -CONT" acorda so o kernel,
-    // entao retoma explicitamente o processo atual e o InterControllerSim.
     for (int i = 0; i < NUM_APPS; i++)
     {
         if (i != atual && processos[i].estado != TERMINADO)
@@ -218,7 +211,7 @@ int main(int argc, char *argv[])
     }
 
     // 4. Preencher o PID de cada processo logo apos o fork correspondente
-        for (int i = 0; i < NUM_APPS; i++)
+    for (int i = 0; i < NUM_APPS; i++)
     {
         int pid = fork();
         if (pid < 0)
@@ -297,7 +290,7 @@ int main(int argc, char *argv[])
             }
             escalonarProximo();
         }
-                else if (msg == 1)
+        else if (msg == 1)
         {
             printf("[Kernel] IRQ1 (D1) recebido\n");
             if (tamD1 > 0)
